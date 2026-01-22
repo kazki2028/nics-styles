@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nics Styles</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fafafa; }
+    header { background: #111; color: white; padding: 20px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .products { display: flex; flex-wrap: wrap; padding: 20px; }
+    .item { flex: 1 1 250px; margin: 10px; background: #fff; border: 1px solid #ddd; padding: 15px; text-align: center; }
+    .item img { width: 100%; height: auto; }
+    footer { background: #111; color: white; text-align: center; padding: 20px; }
+    .social a { margin: 0 10px; color: white; text-decoration: none; font-size: 1.2em; }
+    .social a:hover { color: #ff4081; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Streetwear Trends 2026</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Women</a>
+    </nav>
+  </header>
+
+  <section class="products">
+    <div class="item">
+      <img src="Dress.jpg" alt="Dress">
+      <h2>Dress</h2>
+      <p>₱259</p>
+    </div>
+    <div class="item">
+      <img src="sneakers.jpg" alt="Sneakers">
+      <h2>Classic Sneakers</h2>
+      <p>$60.00</p>
+    </div>
+    <div class="item">
+      <img src="cap.jpg" alt="Cap">
+      <h2>Street Cap</h2>
+      <p>$20.00</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Streetwear Trends. All rights reserved.</p>
+    <div class="social">
+      <a href="https://www.facebook.com/nics.styles.2025" target="_blank">Facebook</a>
+      <a href="https://www.tiktok.com/@nics_stylesmain?_r=1&_d=secCgYIASAHKAESPgo8IKet1Jak6ByuZXU6vARH6BijhLpfQDCN9JQyHMQ%2BMrPnbzVxcRhjo4YfMlxCX6J8TtxqcGO8ggeIg4VCGgA%3D&_svg=1&checksum=1996ad72b76e25d4639a9b8f8d97d1005d4f4411e431e359ef74054579a188fd&item_author_type=1&sec_uid=MS4wLjABAAAAGRePn-VU-dALHsYO8v0SvKmgt2cH6FlnVuT_41Y3n1kiUt_ploK2c72uAreQngHA&sec_user_id=MS4wLjABAAAAGRePn-VU-dALHsYO8v0SvKmgt2cH6FlnVuT_41Y3n1kiUt_ploK2c72uAreQngHA&share_app_id=1180&share_author_id=7231006718138156037&share_link_id=12CD0B91-BB78-46AF-AD53-F476C4A031FF&share_region=PH&share_scene=1&sharer_language=en&social_share_type=4&source=h5_t&timestamp=1769055270&tt_from=copy&u_code=e7m3526k355agl&ug_btm=b8727%2Cb0&user_id=7231006718138156037&utm_campaign=client_share&utm_medium=ios&utm_source=copy" target="_blank">TikTok</a>
+    </div>
+  </footer>
+</body>
+</html>
